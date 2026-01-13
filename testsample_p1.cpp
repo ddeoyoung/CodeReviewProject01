@@ -40,7 +40,7 @@ int sendUserInfoToServer(USER_INFO &info)
 
 
 
-/*주석 생략*/
+/*주석 생략*/ 
 void loadUserInfo(void) {
 	std::string strMessage;
 
